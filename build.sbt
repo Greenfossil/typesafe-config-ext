@@ -1,4 +1,4 @@
-val scala3Version = "3.7.0"
+val scala3Version = "3.7.1"
 
 //https://www.scala-sbt.org/1.x/docs/Publishing.html
 ThisBuild / versionScheme := Some("early-semver")
@@ -8,7 +8,7 @@ lazy val configExt = project
   .settings(
     organization := "com.greenfossil",
     name := "typesafe-config-ext",
-    version := "1.3.0-RC3",
+    version := "1.3.0-RC4",
     scalaVersion := scala3Version,
 
     libraryDependencies ++= Seq(
